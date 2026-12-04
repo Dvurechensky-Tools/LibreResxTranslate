@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 03 декабря 2026 11:21:55
- * Version: 1.0.225
+ * Last Updated: 04 декабря 2026 06:53:28
+ * Version: 1.0.226
  */
 
 using Newtonsoft.Json;
