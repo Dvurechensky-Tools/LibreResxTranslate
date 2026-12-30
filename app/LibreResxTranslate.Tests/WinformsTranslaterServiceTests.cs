@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 29 декабря 2026 14:40:49
- * Version: 1.0.250
+ * Last Updated: 30 декабря 2026 06:53:20
+ * Version: 1.0.251
  */
 
 using LibreResxTranslate.Components;
