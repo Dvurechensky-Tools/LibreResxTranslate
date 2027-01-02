@@ -2,8 +2,8 @@
  * Author: Nikolay Dvurechensky
  * Site: https://dvurechensky.pro/
  * Gmail: dvurechenskysoft@gmail.com
- * Last Updated: 31 декабря 2026 13:30:57
- * Version: 1.0.252
+ * Last Updated: 02 января 2027 12:27:25
+ * Version: 1.0.253
  */
 
 public class Extensions
